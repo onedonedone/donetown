@@ -2,6 +2,10 @@
 !/.gitignore
 !/.npmrc
 !/.prettierrc
+!/notes/
+!/notes/**
 !/package-lock.json
 !/package.json
 !/tsconfig.json
+/notes/.vitepress/cache/
+/notes/.vitepress/dist/
