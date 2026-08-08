@@ -2,6 +2,8 @@
 !/.gitignore
 !/.npmrc
 !/.prettierrc
+!/docs/
+!/docs/**
 !/notes/
 !/notes/**
 !/package-lock.json
