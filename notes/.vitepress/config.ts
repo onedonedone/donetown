@@ -1,9 +1,12 @@
 import { katex } from "@mdit/plugin-katex";
 import { defineConfig } from "vitepress";
 
+const base = process.env.GITHUB_ACTIONS ? "/donetown/" : "/";
+
 export default defineConfig({
+    base,
     description: "notebook scaffold.",
-    head: [["link", { href: "/icon/dt.ico", rel: "icon" }]],
+    head: [["link", { href: `${base}icon/dt.ico`, rel: "icon" }]],
     markdown: { config: (md) => void md.use(katex) },
     themeConfig: {
         logo: "/icon/dt.png",
