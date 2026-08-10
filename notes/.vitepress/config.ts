@@ -1,5 +1,6 @@
 import { katex } from "@mdit/plugin-katex";
 import { defineConfig } from "vitepress";
+import { parseCache } from "vue/compiler-sfc";
 
 const base = process.env.GITHUB_ACTIONS ? "/donetown/" : "/";
 
@@ -28,4 +29,5 @@ export default defineConfig({
         socialLinks: [{ icon: "github", link: "https://github.com/onedonedone/donetown" }],
     },
     title: "donetown",
+    vite: { plugins: [{ handleHotUpdate: () => void parseCache.clear(), name: "clear-cache" }] },
 });
