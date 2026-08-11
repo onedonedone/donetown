@@ -17,6 +17,20 @@ html:root div.vp-doc p.katex-block {
     margin: 1em 0;
     overflow: auto hidden;
     padding: 0.25em 0;
+    scrollbar-width: none; /* the pointer pans the block in place of a scrollbar */
+}
+
+html:root div.vp-doc p.katex-block::-webkit-scrollbar {
+    display: none; /* for the WebKit versions predating scrollbar-width */
+}
+
+html:root div.vp-doc p.katex-block.pan-ready {
+    cursor: grab;
+}
+
+html:root div.vp-doc p.katex-block.pan-held {
+    cursor: grabbing;
+    user-select: none;
 }
 
 html:root.dark {
